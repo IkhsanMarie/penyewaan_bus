@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" rx="20" fill="#fffaf0"/>
+  <rect x="40" y="80" width="720" height="200" rx="18" fill="#1f8a44"/>
+  <rect x="70" y="110" width="620" height="120" rx="8" fill="#ffffff"/>
+  <circle cx="200" cy="320" r="28" fill="#333"/>
+  <circle cx="520" cy="320" r="28" fill="#333"/>
+  <text x="60" y="60" fill="#333" font-family="Arial, Helvetica, sans-serif" font-size="28">Sample Bus 2</text>
+</svg>
